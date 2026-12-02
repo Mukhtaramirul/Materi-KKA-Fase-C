@@ -11,8 +11,17 @@
 5. Buka repo di github.com → **Settings → Pages** → bagian *Build and deployment*, *Source* pilih **GitHub Actions**.
 6. Buka tab **Actions** → pilih **Terbitkan website** → klik **Run workflow**.
    Tunggu 1–2 menit sampai tanda centang hijau.
-7. Website aktif di: `https://USERNAME.github.io/materi-kka-fasec/`
-   (ganti USERNAME dengan username GitHub Anda).
+7. Website aktif di: **https://kkamindua.my.id**
+   (alamat lama `mukhtaramirul.github.io/Materi-KKA-Fase-C/` otomatis dialihkan ke sini).
+
+### Domain kkamindua.my.id
+- Domain dibeli di **Rumahweb**, berlaku sampai **2 Desember 2027**. Perpanjang sebelum tanggal itu
+  (atau aktifkan *Perpanjang Otomatis*), kalau tidak alamat ini berhenti bekerja.
+- DNS di Rumahweb: 4 record **A** `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`,
+  `185.199.111.153`, dan record **CNAME** `www` → `mukhtaramirul.github.io`. Jangan dihapus.
+- Di GitHub **Settings → Pages**, isian *Custom domain* `kkamindua.my.id` jangan dihapus.
+  Jika suatu saat isian ini diubah, jalankan ulang **Actions → Terbitkan website → Run workflow**
+  agar semua link di website ikut menyesuaikan.
 
 ## B. Cara memperbarui
 
@@ -83,11 +92,11 @@ Langkah yang sama diulang sampai selesai.
 ## C. Agar muncul di Google (cukup sekali, setelah website aktif)
 
 1. Buka https://search.google.com/search-console → login dengan akun Google.
-2. Tambah properti → pilih **Awalan URL** → isi `https://USERNAME.github.io/materi-kka-fasec/`.
-3. Verifikasi dengan metode **Tag HTML**: salin kode `<meta name="google-site-verification" ...>`,
-   tempel di `src/_includes/base.njk` tepat di bawah baris `<meta charset="utf-8">`, lalu commit & push.
-   Setelah 1–2 menit klik **Verifikasi**.
-4. Menu **Sitemap** → isi `sitemap.xml` → **Kirim**.
+2. Tambah properti → pilih **Domain** → isi `kkamindua.my.id` → **Lanjutkan**.
+3. Google menampilkan kode **TXT** (diawali `google-site-verification=...`) → salin.
+4. Di Rumahweb → kelola DNS domain → tambah record: Tipe **TXT**, Nama `@`, Isi = kode tadi → simpan.
+5. Tunggu ±15 menit, kembali ke Search Console → klik **Verifikasi**.
+6. Menu **Sitemap** → isi `https://kkamindua.my.id/sitemap.xml` → **Kirim**.
 
 Google biasanya butuh beberapa hari sampai beberapa minggu untuk menampilkan website baru.
 
