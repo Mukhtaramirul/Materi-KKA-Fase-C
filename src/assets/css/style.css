@@ -737,3 +737,22 @@ details.kunci > :last-child { margin-bottom: 16px; }
   .area-belajar { margin-left: var(--lebar-daftar); padding: 32px 40px 120px; }
   .bar-bawah { left: var(--lebar-daftar); }
 }
+
+/* ---------- Materi Scratch: gambar blok dan tampilan ---------- */
+.isi img.blok { display: block; max-width: 100%; height: auto; }
+.daftar-blok { display: grid; gap: 10px; margin: 12px 0 20px; }
+.blok-item {
+  display: grid; grid-template-columns: minmax(0, auto) 1fr; align-items: center; gap: 8px 16px;
+  padding: 12px 14px; border-radius: var(--shape-l); background: var(--md-surface-container-low, var(--md-surface-container));
+}
+.blok-item p { margin: 0 !important; font-size: 15px; }
+@media (max-width: 599px) { .blok-item { grid-template-columns: 1fr; } }
+.skrip { margin: 12px 0 20px; padding: 16px; border-radius: var(--shape-l); background: var(--md-surface-container-low, var(--md-surface-container)); }
+.skrip img.blok { margin: 0 auto 12px; }
+.skrip figcaption { font-size: 15px; color: var(--md-on-surface); text-align: left; }
+.skrip-berdua { display: grid; gap: 12px; }
+@media (min-width: 840px) { .skrip-berdua { grid-template-columns: 1fr 1fr; } }
+.gambar-scratch { display: block; max-width: 100%; height: auto; margin: 0 0 12px; border-radius: var(--shape-m); border: 1px solid var(--md-outline-variant); }
+.gambar-sedang { max-width: 260px; }
+.gambar-sempit { max-width: 160px; }
+.jelajahi-isi img.blok { margin-bottom: 12px; }

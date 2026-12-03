@@ -142,8 +142,8 @@ export default function (eleventyConfig) {
       const id = slugify(teks);
       bagian.push({ id, teks });
       const sub = isiBagian.split(PEMISAH_SUB);
-      // Judul bagian yang hanya diikuti teks pendek digabung dengan sub-bagian pertama.
-      if (sub.length > 1 && tanpaTag(sub[0].replace(/<h2>[\s\S]*?<\/h2>/, "")).length < 200) {
+      // Judul bagian yang hanya diikuti teks pendek (tanpa gambar) digabung dengan sub-bagian pertama.
+      if (sub.length > 1 && !/<img/.test(sub[0]) && tanpaTag(sub[0].replace(/<h2>[\s\S]*?<\/h2>/, "")).length < 200) {
         sub.splice(0, 2, sub[0] + sub[1]);
       }
       sub.forEach((isi, k) =>
