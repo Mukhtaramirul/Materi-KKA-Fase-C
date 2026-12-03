@@ -42,6 +42,28 @@ eleventyImport:
   </aside>
 </section>
 
+<section class="bagian" id="unduh">
+  <h2 class="title-large">Unduh Modul PDF</h2>
+  <ul class="daftar-unduh">
+    {% for item in collections.bab %}
+    <li>
+      <a class="kartu-unduh" href="{{ site.pdfBab }}{{ item.data.bab }}.pdf" download>
+        <span class="avatar bab-{{ item.data.bab }}">{{ item.data.bab }}</span>
+        <span class="kartu-unduh-teks"><small>Bab {{ item.data.bab }}</small>{{ item.data.judul }}</span>
+        <span class="ikon">download</span>
+      </a>
+    </li>
+    {% endfor %}
+    <li>
+      <a class="kartu-unduh kartu-unduh-lengkap" href="{{ site.pdf }}" download>
+        <span class="avatar"><span class="ikon">menu_book</span></span>
+        <span class="kartu-unduh-teks"><small>Semua bab</small>PDF lengkap (dengan glosarium)</span>
+        <span class="ikon">download</span>
+      </a>
+    </li>
+  </ul>
+</section>
+
 <section class="bagian">
   <h2 class="title-large">Fasilitas Kelas</h2>
   <ul class="fasilitas">

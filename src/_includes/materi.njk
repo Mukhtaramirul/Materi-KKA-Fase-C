@@ -13,6 +13,7 @@ layout: base.njk
       <span class="bar-kelas-kecil">Materi KKA Fase C · Bab {{ bab }} dari {{ total }}</span>
       <span class="bar-kelas-besar">{{ judul }}</span>
     </div>
+    <a class="tombol-pdf-atas" href="{{ site.pdfBab }}{{ bab }}.pdf" download aria-label="Unduh PDF Bab {{ bab }}" title="Unduh PDF Bab {{ bab }}"><span class="ikon">download</span>PDF</a>
     <button class="tombol-ikon tombol-daftar" type="button" data-buka-daftar aria-label="Buka daftar isi" aria-controls="daftar-modul"><span class="ikon">toc</span></button>
     <div class="bar-progres" aria-hidden="true"><span data-progres-slide></span></div>
   </header>
