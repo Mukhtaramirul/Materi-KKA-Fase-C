@@ -12,8 +12,8 @@ eleventyImport:
     <p class="kelas-hero-teks">Belajar mengenal koding, berpikir komputasional, Scratch, dan kecerdasan artifisial lewat cerita, contoh sehari-hari, dan aktivitas seru.</p>
 
     <ul class="statistik">
-      <li><span class="ikon">signal_cellular_alt</span><span><small>Level</small>Dasar</span></li>
-      <li><span class="ikon">schedule</span><span><small>Total belajar</small>± {{ collections.bab | totalMenit }} menit</span></li>
+      <li><span class="ikon">calendar_month</span><span><small>Semester</small>1 (Ganjil)</span></li>
+      <li><span class="ikon">lock_open</span><span><small>Akses</small>Gratis</span></li>
       <li><span class="ikon">menu_book</span><span><small>Materi</small>{{ total }} bab</span></li>
       <li><span class="ikon">school</span><span><small>Untuk</small>Kelas 5 &amp; 6</span></li>
     </ul>
@@ -72,7 +72,7 @@ eleventyImport:
           <span class="avatar bab-{{ item.data.bab }}">{{ item.data.bab }}</span>
           <span class="silabus-teks">
             <span class="silabus-judul">{{ item.data.judul }}</span>
-            <span class="silabus-meta">{{ daftarBagian.length }} bagian · ± {{ item.templateContent | menitBaca }} menit</span>
+            <span class="silabus-meta">{{ daftarBagian.length }} bagian</span>
           </span>
           <span class="status-ikon" data-status-bab="{{ item.data.bab }}"></span>
           <span class="ikon silabus-panah">expand_more</span>
