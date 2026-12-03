@@ -5,4 +5,6 @@ export default {
   // Diisi otomatis saat website diterbitkan di GitHub (untuk sitemap & Google).
   url: process.env.SITE_URL || "http://localhost:8080",
   pdf: "/assets/pdf/Materi-KKA-Fase-C-Semester-1.pdf",
+  // PDF per bab: /assets/pdf/Materi-KKA-Bab-1.pdf … Bab-5.pdf
+  pdfBab: "/assets/pdf/Materi-KKA-Bab-",
 };

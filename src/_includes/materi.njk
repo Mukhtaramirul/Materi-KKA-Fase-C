@@ -103,7 +103,7 @@ layout: base.njk
             <a class="tombol tombol-filled" href="{{ berikutnya.url }}">Lanjut ke Bab {{ berikutnya.data.bab }}<span class="ikon">arrow_forward</span></a>
             {% endif %}
             <a class="tombol {% if berikutnya %}tombol-tonal{% else %}tombol-filled{% endif %}" href="/latihan/"><span class="ikon">edit_note</span>Latihan soal</a>
-            <a class="tombol tombol-outlined" href="{{ site.pdf }}" download><span class="ikon">download</span>Unduh PDF</a>
+            <a class="tombol tombol-outlined" href="{{ site.pdfBab }}{{ bab }}.pdf" download><span class="ikon">download</span>Unduh PDF Bab {{ bab }}</a>
           </div>
           <button class="tombol tombol-teks batal-selesai" type="button" data-tandai-selesai><span class="ikon">check_circle</span><span data-teks-tandai>Sudah selesai</span></button>
         </div>

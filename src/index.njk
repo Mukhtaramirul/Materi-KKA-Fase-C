@@ -20,7 +20,7 @@ eleventyImport:
 
     <div class="grup-tombol">
       <a class="tombol tombol-filled" href="{{ collections.bab[0].url }}" data-tombol-lanjut><span class="ikon">play_arrow</span><span data-teks-lanjut>Mulai belajar</span></a>
-      <a class="tombol tombol-outlined" href="{{ site.pdf }}" download><span class="ikon">download</span>Unduh PDF</a>
+      <a class="tombol tombol-outlined" href="{{ site.pdf }}" download><span class="ikon">download</span>Unduh PDF lengkap</a>
     </div>
   </div>
 
@@ -46,7 +46,7 @@ eleventyImport:
   <h2 class="title-large">Fasilitas Kelas</h2>
   <ul class="fasilitas">
     <li><span class="ikon">menu_book</span><span><strong>Materi bacaan</strong>Dibaca langsung di HP atau laptop.</span></li>
-    <li><span class="ikon">download</span><span><strong>Modul PDF</strong>Bisa diunduh dan dicetak.</span></li>
+    <li><span class="ikon">download</span><span><strong>Modul PDF</strong>Bisa diunduh lengkap atau per bab.</span></li>
     <li><span class="ikon">edit_note</span><span><strong>Latihan soal</strong>Uji pemahaman lewat Google Form.</span></li>
     <li><span class="ikon">abc</span><span><strong>Glosarium</strong>Kamus istilah penting.</span></li>
   </ul>
@@ -84,7 +84,10 @@ eleventyImport:
             <li><a href="{{ item.url }}#{{ s.id }}">{{ s.teks | safe }}</a></li>
             {% endfor %}
           </ol>
-          <a class="tombol tombol-tonal" href="{{ item.url }}">Buka Bab {{ item.data.bab }}<span class="ikon">arrow_forward</span></a>
+          <div class="grup-tombol">
+            <a class="tombol tombol-tonal" href="{{ item.url }}">Buka Bab {{ item.data.bab }}<span class="ikon">arrow_forward</span></a>
+            <a class="tombol tombol-teks" href="{{ site.pdfBab }}{{ item.data.bab }}.pdf" download><span class="ikon">download</span>PDF Bab {{ item.data.bab }}</a>
+          </div>
         </div>
       </details>
     </li>

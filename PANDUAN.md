@@ -35,7 +35,8 @@ Bisa juga langsung di github.com: buka file → ikon pensil ✏️ → ubah → 
 | Menambah / mengganti link Google Form | `src/_data/latihan.json` |
 | Mengubah isi materi suatu bab | `src/materi/bab-1.md` … `bab-5.md` |
 | Menambah bab baru | Salin `bab-5.md` → beri nama `bab-6.md` → ubah `bab: 6`, `judul`, `tujuan`, dan isinya |
-| Mengganti file PDF | Timpa `src/assets/pdf/Materi-KKA-Fase-C-Semester-1.pdf` (nama file harus sama) |
+| Mengganti PDF lengkap | Timpa `src/assets/pdf/Materi-KKA-Fase-C-Semester-1.pdf` (nama file harus sama) |
+| Mengganti PDF satu bab | Timpa `src/assets/pdf/Materi-KKA-Bab-1.pdf` … `Materi-KKA-Bab-5.pdf` (nama file harus sama) |
 | Menambah gambar | Taruh di `src/assets/img/`, lalu tulis `![keterangan](/assets/img/nama-file.jpg)` di materi |
 
 ### Contoh menambah link soal di `latihan.json`
