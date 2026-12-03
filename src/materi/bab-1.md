@@ -1,5 +1,6 @@
 ---
 bab: 1
+ikon: "code"
 judul: "Koding dan Kecerdasan Artifisial (KA)"
 tujuan: "Mengenal apa itu koding dan kecerdasan artifisial (KA), serta pentingnya belajar keduanya sejak dini"
 ---

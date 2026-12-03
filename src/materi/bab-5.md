@@ -1,5 +1,6 @@
 ---
 bab: 5
+ikon: "home"
 judul: "Kecerdasan Artifisial dalam Kehidupan Sehari-hari"
 tujuan: "Mengenal manfaat KA di berbagai bidang kehidupan serta membedakan KA yang membantu dan KA yang berisiko"
 ---

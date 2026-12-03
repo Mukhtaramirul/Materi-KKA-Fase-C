@@ -82,10 +82,10 @@
     const labelMaju = document.querySelector("[data-label-maju]");
     const hrefMundur = tombolMundur.href;
     const hrefMaju = tombolMaju.href;
-    const adaBabBerikutnya = !hrefMaju.endsWith("/latihan/");
-    const adaBabSebelumnya = !hrefMundur.includes("#silabus");
     const penghitung = document.querySelector("[data-penghitung]");
     const garisSlide = document.querySelector("[data-progres-slide]");
+    const wadahTitik = document.querySelector("[data-titik-slide]");
+    const titik = slide.map(() => wadahTitik.appendChild(document.createElement("span")));
     const tautanSlide = [...document.querySelectorAll(".sub-list [data-ke-slide]")];
     const terakhir = slide.length - 1;
     let posisi = 0;
@@ -98,15 +98,16 @@
       const id = slide[posisi].id;
       history.replaceState(null, "", posisi === 0 ? location.pathname : "#" + id);
 
-      penghitung.textContent = `${posisi + 1} / ${slide.length}`;
+      penghitung.innerHTML = `<span class="teks-halaman">Halaman </span>${posisi + 1} dari ${slide.length}`;
+      titik.forEach((t, i) => (t.className = i < posisi ? "lewat" : i === posisi ? "kini" : ""));
       garisSlide.style.width = ((posisi + 1) / slide.length) * 100 + "%";
       const induk = slide[posisi].dataset.induk || id;
       tautanSlide.forEach((a) => a.classList.toggle("aktif", a.dataset.keSlide === induk));
 
-      labelMundur.textContent = posisi > 0 ? "Sebelumnya" : adaBabSebelumnya ? "Bab sebelumnya" : "Silabus";
+      labelMundur.textContent = posisi > 0 ? "Kembali" : tombolMundur.dataset.labelAwal;
       tombolMundur.href = posisi === 0 ? hrefMundur : "#" + slide[posisi - 1].id;
       labelMaju.textContent =
-        posisi < terakhir ? "Selanjutnya" : adaBabBerikutnya ? "Bab berikutnya" : "Latihan soal";
+        posisi < terakhir ? "Lanjut" : tombolMaju.dataset.labelAkhir;
       tombolMaju.href = posisi < terakhir ? "#" + slide[posisi + 1].id : hrefMaju;
 
       // Sampai di slide terakhir = bab selesai dibaca.

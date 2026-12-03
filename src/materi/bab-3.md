@@ -1,5 +1,6 @@
 ---
 bab: 3
+ikon: "extension"
 judul: "Blok Koding (Scratch)"
 tujuan: "Menerapkan instruksi digital melalui blok koding di Scratch"
 ---

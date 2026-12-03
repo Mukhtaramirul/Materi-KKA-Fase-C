@@ -1,5 +1,6 @@
 ---
 bab: 2
+ikon: "psychology"
 judul: "Berpikir Komputasional"
 subjudul: "Dekomposisi, Abstraksi, Pengenalan Pola, dan Algoritma"
 tujuan: "Menerapkan berpikir komputasional untuk menyelesaikan masalah sehari-hari secara sistematis, serta mengenal tiga jenis algoritma: sekuensial, percabangan, dan perulangan"

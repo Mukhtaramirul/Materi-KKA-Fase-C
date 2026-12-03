@@ -1,5 +1,6 @@
 ---
 bab: 4
+ikon: "smart_toy"
 judul: "Berkenalan dengan Kecerdasan Artifisial (KA)"
 tujuan: "Mengenal pengertian KA, perbedaan KA dengan kecerdasan manusia, cara kerja KA, dan jenis-jenis KA di sekitar kita"
 ---

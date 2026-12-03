@@ -8,22 +8,22 @@ layout: base.njk
 <div class="kelas" data-bab-sekarang="{{ bab }}">
 
   <header class="bar-kelas">
-    <a class="tombol-ikon" href="/#silabus" aria-label="Kembali ke halaman kelas"><span class="ikon">arrow_back</span></a>
+    <a class="tombol-ikon" href="/#silabus" aria-label="Kembali ke daftar bab"><span class="ikon">arrow_back</span></a>
     <div class="bar-kelas-judul">
       <span class="bar-kelas-kecil">Materi KKA Fase C · Bab {{ bab }} dari {{ total }}</span>
       <span class="bar-kelas-besar">{{ judul }}</span>
     </div>
-    <button class="tombol-ikon tombol-daftar" type="button" data-buka-daftar aria-label="Buka daftar modul" aria-controls="daftar-modul"><span class="ikon">toc</span></button>
+    <button class="tombol-ikon tombol-daftar" type="button" data-buka-daftar aria-label="Buka daftar isi" aria-controls="daftar-modul"><span class="ikon">toc</span></button>
     <div class="bar-progres" aria-hidden="true"><span data-progres-slide></span></div>
   </header>
 
   <aside class="daftar-modul" id="daftar-modul" aria-label="Daftar modul">
     <div class="daftar-modul-kepala">
       <div>
-        <p class="daftar-modul-judul">Daftar Modul</p>
+        <p class="daftar-modul-judul">Daftar Isi</p>
         <p class="daftar-modul-progres" data-progres-teks>0 dari {{ total }} bab selesai</p>
       </div>
-      <button class="tombol-ikon tutup-daftar" type="button" data-tutup-daftar aria-label="Tutup daftar modul"><span class="ikon">close</span></button>
+      <button class="tombol-ikon tutup-daftar" type="button" data-tutup-daftar aria-label="Tutup daftar isi"><span class="ikon">close</span></button>
     </div>
     <ol class="modul-list">
       {% for item in collections.bab %}
@@ -58,36 +58,32 @@ layout: base.njk
     <article class="materi isi">
 
       <section class="slide slide-pembuka" id="pengantar">
-        <header class="materi-kepala">
-          <p class="materi-meta">
-            <span class="chip bab-{{ bab }}">Bab {{ bab }}</span>
-            <span class="meta-item"><span class="ikon">schedule</span>± {{ content | menitBaca }} menit baca</span>
-            <span class="meta-item"><span class="ikon">toc</span>{{ potong.bagian.length }} bagian</span>
-          </p>
-          <h1 class="headline">{{ judul }}</h1>
-          {% if subjudul %}<p class="subjudul">{{ subjudul }}</p>{% endif %}
-        </header>
+        {% if potong.pembuka | trim %}
+        <div class="sampul">{{ potong.pembuka | safe }}</div>
+        {% else %}
+        <div class="sampul sampul-ikon bab-{{ bab }}" aria-hidden="true"><span class="ikon">{{ ikon or "menu_book" }}</span></div>
+        {% endif %}
+
+        <p class="materi-meta">
+          <span class="chip bab-{{ bab }}">Bab {{ bab }}</span>
+          <span class="meta-item"><span class="ikon">schedule</span>Sekitar {{ content | menitBaca }} menit</span>
+        </p>
+        <h1 class="headline">{{ judul }}</h1>
+        {% if subjudul %}<p class="subjudul">{{ subjudul }}</p>{% endif %}
 
         {% if tujuan %}
         <div class="kartu-info kartu-tujuan">
           <span class="ikon">flag</span>
           <div>
-            <p class="kartu-info-judul">Yang akan kamu pelajari</p>
+            <p class="kartu-info-judul">Hari ini kamu akan belajar…</p>
             <p>{{ tujuan }}</p>
           </div>
         </div>
         {% endif %}
 
-        {{ potong.pembuka | safe }}
-
-        <details class="isi-bab">
-          <summary class="isi-bab-judul">Lihat isi bab ({{ potong.bagian.length }} bagian)<span class="ikon">expand_more</span></summary>
-          <ol>
-            {% for s in potong.bagian %}
-            <li><a href="#{{ s.id }}" data-ke-slide="{{ s.id }}">{{ s.teks | safe }}</a></li>
-            {% endfor %}
-          </ol>
-        </details>
+        {% set pertama = potong.slide[0] %}
+        <a class="tombol tombol-filled tombol-mulai" href="#{{ pertama.id }}" data-ke-slide="{{ pertama.id }}"><span class="ikon">play_arrow</span>Ayo mulai belajar!</a>
+        <p class="petunjuk-geser"><span class="ikon">touch_app</span>Tekan <strong>Lanjut</strong> atau geser layar untuk pindah halaman.</p>
       </section>
 
       {% for s in potong.slide %}
@@ -118,12 +114,12 @@ layout: base.njk
   </main>
 
   <nav class="bar-bawah" aria-label="Pindah slide">
-    <a class="tombol tombol-teks" href="{{ sebelumnya.url if sebelumnya else '/#silabus' }}" data-tombol-mundur>
-      <span class="ikon">arrow_back</span><span data-label-mundur>Sebelumnya</span>
+    <a class="tombol tombol-teks" href="{{ sebelumnya.url if sebelumnya else '/#silabus' }}" data-tombol-mundur data-label-awal="{{ ('Bab ' + (bab - 1)) if sebelumnya else 'Daftar Bab' }}">
+      <span class="ikon">arrow_back</span><span data-label-mundur>Kembali</span>
     </a>
-    <span class="penghitung-slide" data-penghitung aria-live="polite"></span>
-    <a class="tombol tombol-filled" href="{{ berikutnya.url if berikutnya else '/latihan/' }}" data-tombol-maju>
-      <span data-label-maju>Selanjutnya</span><span class="ikon">arrow_forward</span>
+    <div class="penghitung-slide"><span class="titik-slide" data-titik-slide aria-hidden="true"></span><span data-penghitung aria-live="polite"></span></div>
+    <a class="tombol tombol-filled" href="{{ berikutnya.url if berikutnya else '/latihan/' }}" data-tombol-maju data-label-akhir="{{ ('Bab ' + (bab + 1)) if berikutnya else 'Latihan' }}">
+      <span data-label-maju>Lanjut</span><span class="ikon">arrow_forward</span>
     </a>
   </nav>
 </div>
