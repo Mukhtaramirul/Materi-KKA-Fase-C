@@ -759,7 +759,6 @@ details.kunci > :last-child { margin-bottom: 16px; }
 
 /* ---------- Unduh PDF per bab ---------- */
 .daftar-unduh { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-@media (min-width: 600px) { .daftar-unduh { grid-template-columns: 1fr 1fr; } }
 .kartu-unduh {
   display: flex; align-items: center; gap: 16px; min-height: 72px; padding: 12px 16px;
   border-radius: var(--shape-l); text-decoration: none; color: var(--md-on-surface);
@@ -772,6 +771,19 @@ details.kunci > :last-child { margin-bottom: 16px; }
 .kartu-unduh-lengkap { background: var(--md-primary-container); color: var(--md-on-primary-container); border-color: transparent; }
 .kartu-unduh-lengkap .avatar { background: var(--md-primary); color: var(--md-on-primary); }
 .kartu-unduh-lengkap small { color: inherit; opacity: 0.8; }
+.daftar-unduh-sub { margin: 8px 0 0; font-size: 14px; font-weight: 500; color: var(--md-on-surface-variant); }
+.dialog-unduh {
+  width: min(480px, calc(100% - 32px)); max-height: calc(100% - 48px); padding: 24px 20px 20px;
+  border: 0; border-radius: var(--shape-xl); overflow-y: auto;
+  background: var(--md-surface-container-high, var(--md-surface-container)); color: var(--md-on-surface);
+}
+.dialog-unduh::backdrop { background: rgb(0 0 0 / 0.45); }
+.dialog-kepala { display: flex; align-items: center; gap: 12px; }
+.dialog-kepala > .ikon { color: var(--md-primary); }
+.dialog-kepala h2 { flex: 1; margin: 0; font-size: 22px; line-height: 28px; font-weight: 400; }
+.dialog-teks { margin: 4px 0 16px; color: var(--md-on-surface-variant); }
+.dialog-unduh .kartu-unduh { min-height: 64px; background: var(--md-surface); }
+.dialog-unduh .kartu-unduh-lengkap { background: var(--md-primary-container); }
 .tombol-pdf-atas {
   display: inline-flex; align-items: center; gap: 4px; flex-shrink: 0; height: 36px; padding: 0 12px 0 8px;
   border-radius: var(--shape-full); text-decoration: none; font-size: 14px; font-weight: 500;

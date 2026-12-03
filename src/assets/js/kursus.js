@@ -64,6 +64,16 @@
     tampilkan();
   });
 
+  // Pilihan unduh PDF (lengkap / per bab / glosarium).
+  const dialogUnduh = document.getElementById("dialog-unduh");
+  if (dialogUnduh?.showModal) {
+    document.querySelectorAll("[data-buka-unduh]").forEach((el) =>
+      el.addEventListener("click", (e) => { e.preventDefault(); dialogUnduh.showModal(); })
+    );
+    dialogUnduh.querySelector("[data-tutup-unduh]").addEventListener("click", () => dialogUnduh.close());
+    dialogUnduh.addEventListener("click", (e) => { if (e.target === dialogUnduh) dialogUnduh.close(); }); // ketuk di luar kotak
+  }
+
   // Daftar modul (laci di HP).
   const bukaDaftar = (buka) => document.body.classList.toggle("daftar-terbuka", buka);
   document.querySelectorAll("[data-buka-daftar]").forEach((el) => el.addEventListener("click", () => bukaDaftar(true)));

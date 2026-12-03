@@ -7,4 +7,7 @@ export default {
   pdf: "/assets/pdf/Materi-KKA-Fase-C-Semester-1.pdf",
   // PDF per bab: /assets/pdf/Materi-KKA-Bab-1.pdf … Bab-5.pdf
   pdfBab: "/assets/pdf/Materi-KKA-Bab-",
+  pdfGlosarium: "/assets/pdf/Materi-KKA-Glosarium.pdf",
+  // Nomor versi untuk memaksa browser memuat CSS/JS terbaru setelah website diperbarui.
+  versi: Date.now().toString(36),
 };

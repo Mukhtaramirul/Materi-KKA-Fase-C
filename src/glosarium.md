@@ -7,6 +7,8 @@ permalink: /glosarium/
 
 <p class="pengantar">Daftar istilah penting dalam materi ini, disusun berurutan abjad agar mudah dicari kembali.</p>
 
+<p><a class="tombol tombol-tonal" href="{{ site.pdfGlosarium }}" download><span class="ikon">download</span>Unduh PDF Glosarium</a></p>
+
 <dl class="glosarium">
 <dt>Abstraksi</dt><dd>Teknik berpikir komputasional yang fokus pada hal penting dan mengabaikan hal yang tidak berkaitan dengan masalah yang sedang diselesaikan.</dd>
 <dt>Algoritma</dt><dd>Kumpulan langkah-langkah yang disusun urut dan logis untuk menyelesaikan suatu masalah atau mencapai suatu tujuan; biasanya disusun setelah dekomposisi, abstraksi, dan pengenalan pola dilakukan.</dd>
