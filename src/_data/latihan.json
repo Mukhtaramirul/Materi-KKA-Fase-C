@@ -3,6 +3,21 @@
     "kelas": "Kelas 5",
     "soal": [
       {
+        "judul": "Bab 1 & 2: Koding, KA, dan Berpikir Komputasional",
+        "link": "https://docs.google.com/forms/d/e/1FAIpQLScSpJLzz5NRKndAWIu6M7G1tG-k8tX9umHP9AyWvsiFwddcFA/viewform",
+        "jenis": "Latihan per bab · 10 PG + 10 isian"
+      },
+      {
+        "judul": "Bab 3: Blok Koding (Scratch)",
+        "link": "https://docs.google.com/forms/d/e/1FAIpQLScpNizUk4BOhuLOsfRuw1Cgj7_NkfHJ9p904Y5TLNf6ToJJug/viewform",
+        "jenis": "Latihan per bab · 10 PG + 10 isian"
+      },
+      {
+        "judul": "Bab 4 & 5: Kecerdasan Artifisial",
+        "link": "https://docs.google.com/forms/d/e/1FAIpQLScF_HqxNJ1ajRiSoqhMjPQkR1iullyD68uqaS9egrnpzUR3UA/viewform",
+        "jenis": "Latihan per bab · 10 PG + 10 isian"
+      },
+      {
         "judul": "Latihan Soal KKA Kelas 5",
         "link": "https://docs.google.com/forms/d/e/1FAIpQLSfRdCIwBbrk4s-a3WFijQyr9ZnrcI0WWUzoaPvrOR3_uDkHoA/viewform"
       },
@@ -11,8 +26,16 @@
         "link": "https://docs.google.com/forms/d/e/1FAIpQLSfpACY7VNW2bLkwV2FOXlCu8N-RzC1jkYeIsGUQ_INLrFlAng/viewform"
       },
       {
-        "judul": "Latihan Isian KKA Kelas 5 - Kecerdasan Artifisial (10 isian)",
+        "judul": "Latihan Isian Kecerdasan Artifisial (10 isian)",
         "link": "https://docs.google.com/forms/d/e/1FAIpQLSdfQcazp8I1T5iQFWqaS7dRVlruT_jkxMXJkd1gY9gUrVywKw/viewform"
+      },
+      {
+        "judul": "Latihan Pilihan Ganda Kecerdasan Artifisial (20 PG)",
+        "link": "https://docs.google.com/forms/d/e/1FAIpQLScIGWsnyVK0sXVYDSDQDzYl0I-eEiE_QFaK1T97zmiNF7A3ow/viewform"
+      },
+      {
+        "judul": "Latihan Soal KKA - Kelas V (17 PG + 4 isian)",
+        "link": "https://docs.google.com/forms/d/e/1FAIpQLSc4sUQS06TXhApQctH_SR01tbPnuknFIkJF3XSnDMy2NtlpwQ/viewform"
       }
     ]
   },
@@ -20,11 +43,26 @@
     "kelas": "Kelas 6",
     "soal": [
       {
-        "judul": "Latihan Soal Koding dan KA (Kelas 6)",
+        "judul": "Bab 1 & 2: Koding, KA, dan Berpikir Komputasional",
+        "link": "https://docs.google.com/forms/d/e/1FAIpQLSfl1UI3FayIzWB2BRqiaulDI-IFjAdxhXNVy7AMACKAPFD65A/viewform",
+        "jenis": "Latihan per bab · 10 PG + 10 isian"
+      },
+      {
+        "judul": "Bab 3: Blok Koding (Scratch)",
+        "link": "https://docs.google.com/forms/d/e/1FAIpQLSelF9W-H4X0q8K9h4sZGSoc1dQuCJNrrKWgrzUZ-PhNFzZi8Q/viewform",
+        "jenis": "Latihan per bab · 10 PG + 10 isian"
+      },
+      {
+        "judul": "Bab 4 & 5: Kecerdasan Artifisial",
+        "link": "https://docs.google.com/forms/d/e/1FAIpQLSc-nLab0Ot4NSAt91wu24I2hWoTw9vmA8FYQrn2OE3X8eyh8Q/viewform",
+        "jenis": "Latihan per bab · 10 PG + 10 isian"
+      },
+      {
+        "judul": "Latihan Soal Koding dan KA",
         "link": "https://docs.google.com/forms/d/e/1FAIpQLSfB0JM09ZFMtUvkxsRJtSjEFAokVUgN4OqNtvYmwd3CtypoAw/viewform"
       },
       {
-        "judul": "Latihan Soal KKA - Kecerdasan Artifisial - Kelas VI (15 PG)",
+        "judul": "Latihan Soal KKA Kelas 6 (15 PG)",
         "link": "https://docs.google.com/forms/d/e/1FAIpQLSe-IP2PubDkUYAUFboWc5mQy3kn2Pmf1zn-rRZYrCrOlIH2LA/viewform"
       }
     ]

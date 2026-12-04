@@ -16,7 +16,7 @@ permalink: /latihan/
       <span class="avatar{% if ulangan %} avatar-tersier{% endif %}"><span class="ikon">{{ "quiz" if ulangan else "assignment" }}</span></span>
       <span class="latihan-teks">
         <span class="latihan-judul">{{ s.judul }}</span>
-        <span class="latihan-sub">{{ "Ulangan harian" if ulangan else "Latihan" }} · Google Form</span>
+        <span class="latihan-sub">{{ s.jenis or ("Ulangan harian" if ulangan else "Latihan") }} · Google Form</span>
       </span>
       <a class="tombol tombol-tonal" href="{{ s.link }}" target="_blank" rel="noopener">Kerjakan<span class="ikon">open_in_new</span></a>
     </li>
